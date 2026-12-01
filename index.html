@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KHOA STUDIO // Indie Game Development</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hiệu ứng hạt nền động -->
+    <canvas id="bg-canvas"></canvas>
+    <div class="scanlines"></div>
+
+    <nav class="navbar">
+        <div class="logo">KHOA<span>STUDIO</span></div>
+        <div class="nav-links">
+            <a href="https://khoasonic12.itch.io/" target="_blank">itch.io</a>
+            <a href="#featured">Dự án</a>
+            <a href="#about">Studio</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="status-pill"><span class="dot"></span> SYSTEM ONLINE // READY</div>
+        <h1 class="glitch" data-text="KHOA STUDIO">KHOA STUDIO</h1>
+        <p class="subtitle"><span id="typewriter"></span><span class="cursor">|</span></p>
+    </header>
+
+    <main class="container" id="featured">
+        <!-- Thẻ dự án 3D -->
+        <div class="game-card" id="tilt-card">
+            <div class="card-glow"></div>
+            <div class="card-content">
+                <div class="card-header">
+                    <span class="tag">PC • WINDOWS</span>
+                    <span class="version">BUILD v1.0</span>
+                </div>
+                
+                <h2 class="game-title">TÊN GAME CỦA BẠN</h2>
+                
+                <!-- Các tab chuyển đổi bằng JS -->
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="overview">Tổng quan</button>
+                    <button class="tab-btn" data-tab="features">Tính năng</button>
+                    <button class="tab-btn" data-tab="specs">Cấu hình</button>
+                </div>
+
+                <div class="tab-content active" id="overview">
+                    <p>
+                        Trải nghiệm góc nhìn thứ nhất đầy căng thẳng trên PC. Quan sát hệ thống camera an ninh, quản lý nguồn điện hạn hẹp và sinh tồn trước những thực thể ẩn nấp trong bóng tối.
+                    </p>
+                </div>
+
+                <div class="tab-content" id="features">
+                    <ul class="feature-list">
+                        <li>Hệ thống giám sát CCTV đa góc nhìn thời gian thực.</li>
+                        <li>Cơ chế quản lý năng lượng và khóa thẻ từ bảo mật.</li>
+                        <li>Hiệu ứng hình ảnh Analog / Film Grain chân thực.</li>
+                    </ul>
+                </div>
+
+                <div class="tab-content" id="specs">
+                    <div class="specs-grid">
+                        <div><span>HĐH:</span> Windows 10/11 (64-bit)</div>
+                        <div><span>CPU:</span> Intel Core i5 / AMD Ryzen 5</div>
+                        <div><span>RAM:</span> 8 GB</div>
+                        <div><span>Lưu trữ:</span> 1 GB trống</div>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <a href="https://khoasonic12.itch.io/" target="_blank" class="btn-primary">
+                        TẢI BẢN CÀI ĐẶT (.EXE)
+                    </a>
+                    <button class="btn-secondary" id="copy-link-btn">Sao chép link trang</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="about">
+        <p>&copy; 2026 KHOA STUDIO. Thiết kế & Phát triển độc lập.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
